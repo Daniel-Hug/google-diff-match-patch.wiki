@@ -1,4 +1,4 @@
-**Note:** These are the docs written by [Neil Fraser](https://github.com/NeilFraser) taken from [the Wayback Machine's capture](https://web.archive.org/web/20160110201636/https://code.google.com/p/google-diff-match-patch/wiki/API) of the Wiki that once existed [where the project is hosted on Google Code](https://code.google.com/p/google-diff-match-patch/).
+**Note:** These are docs written by [Neil Fraser](https://github.com/NeilFraser) taken from [the Wayback Machine's capture](https://web.archive.org/web/20160110201636/https://code.google.com/p/google-diff-match-patch/wiki/API) of the Wiki that once existed [where the project is hosted on Google Code](https://code.google.com/p/google-diff-match-patch/).
 
 ### Introduction
 
@@ -27,7 +27,7 @@ The efficiency cleanup is based on the observation that a diff made up of large 
 
 ### `diff_levenshtein(diffs) => int`
 
-Given a diff, measure its Levenshtein distance in terms of the number of inserted, deleted or substituted characters. The minimum distance is 0 which means equality, the maximum distance is the length of the longer string.
+Given a diff, measure its [Levenshtein distance](http://en.wikipedia.org/wiki/Levenshtein_distance) in terms of the number of inserted, deleted or substituted characters. The minimum distance is 0 which means equality, the maximum distance is the length of the longer string.
 
 ### `diff_prettyHtml(diffs) => html`
 
