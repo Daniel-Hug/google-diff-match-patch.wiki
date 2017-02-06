@@ -1,4 +1,4 @@
-**Note:** These are the docs written by [Neil Fraser](https://neil.fraser.name/) taken from [the Wayback Machine's capture](https://web.archive.org/web/20160110201636/https://code.google.com/p/google-diff-match-patch/wiki/API) of the Wiki that once existed [where the project is hosted on Google Code](https://code.google.com/p/google-diff-match-patch/).
+**Note:** These are the docs written by [Neil Fraser](https://github.com/NeilFraser) taken from [the Wayback Machine's capture](https://web.archive.org/web/20160110201636/https://code.google.com/p/google-diff-match-patch/wiki/API) of the Wiki that once existed [where the project is hosted on Google Code](https://code.google.com/p/google-diff-match-patch/).
 
 ### Introduction
 
