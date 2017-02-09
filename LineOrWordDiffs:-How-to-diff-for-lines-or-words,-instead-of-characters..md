@@ -27,7 +27,7 @@ What's happening here is that the texts are rebuilt by the `diff_linesToChars` f
 
 Adding `dmp.diff_cleanupSemantic(diffs);` before returning the diffs is probably a good idea so that the diff is more human-readable.
 
-Word Mode
+### Word Mode
 Computing a word-mode diff is exactly the same as the line-mode diff, except you will have to make a copy of `diff_linesToChars` and call it `diff_linesToWords`. Look for the line that identifies the next line boundary:
 
 ```
