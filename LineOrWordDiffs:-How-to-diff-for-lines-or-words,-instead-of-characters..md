@@ -8,7 +8,7 @@ Note that the following applies to all language ports except Lua. Lua currently 
 ### Line Mode
 Computing a line-mode diff is really easy.
 
-```
+```js
 function diff_lineMode(text1, text2) {
   var dmp = new diff_match_patch();
   var a = dmp.diff_linesToChars_(text1, text2);
@@ -30,7 +30,7 @@ Adding `dmp.diff_cleanupSemantic(diffs);` before returning the diffs is probably
 ### Word Mode
 Computing a word-mode diff is exactly the same as the line-mode diff, except you will have to make a copy of `diff_linesToChars` and call it `diff_linesToWords`. Look for the line that identifies the next line boundary:
 
-```
+```js
   lineEnd = text.indexOf('\n', lineStart);
 ```
 
