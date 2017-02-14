@@ -1,4 +1,4 @@
-**Note:** These are docs written by [Neil Fraser](https://github.com/NeilFraser) taken from [the Wayback Machine's capture](https://web.archive.org/web/20160110201643/https://code.google.com/p/google-diff-match-patch/wiki/LineOrWordDiffs) of the Wiki that once existed [where the project is hosted on Google Code](https://code.google.com/p/google-diff-match-patch/).
+**Note:** These are docs written by [Neil Fraser](https://github.com/NeilFraser) taken from [the Wayback Machine's capture](https://web.archive.org/web/20160110201643/https://code.google.com/p/google-diff-match-patch/wiki/LineOrWordDiffs) of the Wiki that once existed [where the project is hosted on Google Code](https://code.google.com/archive/p/google-diff-match-patch/).
 
 ### Introduction
 The difference algorithm in this library operates in character mode. This produces the most detailed diff possible. However, for some applications one may wish to take a coarser approach.
