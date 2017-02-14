@@ -1,4 +1,4 @@
-**Note:** These docs are copied from [Google Code](https://code.google.com/p/google-diff-match-patch/).
+**Note:** These docs are copied from [Google Code](https://code.google.com/archive/p/google-diff-match-patch/).
 
 The Diff Match and Patch libraries offer robust algorithms to perform the operations required for synchronizing plain text.
 
