@@ -1,4 +1,4 @@
-**Note:** These are docs written by [Neil Fraser](https://github.com/NeilFraser) taken from [the Wayback Machine's capture](https://web.archive.org/web/20160110201644/https://code.google.com/p/google-diff-match-patch/wiki/Unidiff) of the Wiki that once existed [where the project is hosted on Google Code](https://code.google.com/p/google-diff-match-patch/).
+**Note:** These are docs written by [Neil Fraser](https://github.com/NeilFraser) taken from [the Wayback Machine's capture](https://web.archive.org/web/20160110201644/https://code.google.com/p/google-diff-match-patch/wiki/Unidiff) of the Wiki that once existed [where the project is hosted on Google Code](https://code.google.com/archive/p/google-diff-match-patch/).
 
 ### Introduction
 
